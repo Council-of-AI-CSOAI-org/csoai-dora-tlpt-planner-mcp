@@ -34,7 +34,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://meok.ai"
-Repository = "https://github.com/CSOAI-ORG/meok-dora-tlpt-planner-mcp"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/csoai-dora-tlpt-planner-mcp"
 Issues = "https://github.com/CSOAI-ORG/meok-dora-tlpt-planner-mcp/issues"
 Documentation = "https://meok.ai/docs"
 
